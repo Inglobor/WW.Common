@@ -1,0 +1,5 @@
+﻿WW Common is free for non-commercial usage. For usage in commercial projects (direct or indirect), please see the author for terms & written permission. User is not allowed to use the code in commercial projects (direct or indirect) without written permission from the author.
+
+User is not allowed to disassemble or reverse-engineer WW assembly(ies).
+
+Module is provided as-is, without any kind of guaranty regarding functionality, performance, or otherwise.

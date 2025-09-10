@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>netstandard2.0</TargetFramework>
+		<RootNamespace>WW.Common</RootNamespace>
+		<AssemblyName>WW.Common</AssemblyName>
+		<PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+		<Authors>Luboš Kresta</Authors>
+		<Company>WW</Company>
+		<Product>WW.Common functionality</Product>
+		<Description>Infrastructure support features.</Description>
+		<Copyright>Luboš Kresta 2019-2020</Copyright>
+		<PackageLicenseFile>License.txt</PackageLicenseFile>
+		<PackageReleaseNotes>Initial private release.</PackageReleaseNotes>
+		<NeutralLanguage>en</NeutralLanguage>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<LangVersion>9.0</LangVersion>
+		<Nullable>enable</Nullable>
+
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Remove="ReturnValue.proto" />
+		<None Include="License.txt">
+			<Pack>True</Pack>
+			<PackagePath></PackagePath>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Grpc" Version="1.21.0" />
+		<PackageReference Include="Grpc.Tools" Version="1.21.0">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<!--<PackageReference Include="protobuf" Version="2.6.1.1" />-->
+		<PackageReference Include="Google.Protobuf" Version="3.28.3" />
+
+	</ItemGroup>
+
+	<ItemGroup>
+		<Protobuf Include="ReturnValue.proto" GrpcServices="None" />
+	</ItemGroup>
+
+</Project>

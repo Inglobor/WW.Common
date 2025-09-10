@@ -1,0 +1,16 @@
+﻿syntax = "proto3";
+
+//option java_multiple_files = true;
+//option java_package = "io.grpc.examples.helloworld";
+//option java_outer_classname = "HelloWorldProto";
+//option objc_class_prefix = "HLW";
+
+package WW.Common;
+
+// option csharp_namespace="WW.Common";
+
+message ReturnValue {
+  bool Result = 1;
+  uint32 ErrorCode = 2;
+  string Message = 3;
+}
